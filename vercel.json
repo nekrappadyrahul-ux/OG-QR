@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm ci --prefix QR-STUDIO-Dotted-Image-QR",
+  "buildCommand": "npm run build --prefix QR-STUDIO-Dotted-Image-QR",
+  "outputDirectory": "QR-STUDIO-Dotted-Image-QR/public-site"
+}
