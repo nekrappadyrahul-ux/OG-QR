@@ -1,8 +1,10 @@
 # OG-QR — QR Studio
 
-QR Studio is an image-integrated QR generator. The public site is deployed from the `main` branch with GitHub Actions:
+QR Studio is an image-integrated QR generator. GitHub Pages serves the static app from the `main` branch:
 
 **https://nekrappadyrahul-ux.github.io/OG-QR/**
+
+The root page forwards to the latest built app in `QR-STUDIO-Dotted-Image-QR/public-site`.
 
 ## Run locally
 
